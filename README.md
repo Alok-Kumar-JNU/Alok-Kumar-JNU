@@ -50,10 +50,9 @@ My broader research examines urban growth, urban systems, economic development, 
 
 I enjoy exploring new places, learning from different disciplines, and understanding how historical, geographical, and economic processes shape contemporary societies.
 
-### 🌐 Find Me
+### 🌐 Associated With
 
 * 🌍 [Jawaharlal Nehru University](https://jnu.ac.in)
-* 💻 GitHub: [@alokjnu](https://github.com/alokjnu)
 
 ---
 
