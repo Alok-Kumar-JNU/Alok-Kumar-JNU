@@ -8,7 +8,7 @@ I'm **Alok Kumar**, a researcher interested in understanding how cities grow, tr
 * 📊 **Urban Economics & Regional Inequality**
 * 🌆 **Urban Systems and City Growth**
 * 🧩 **Complexity Theory and Cities**
-* 🤖 **Agent-Based Models & Computational Urban Science**
+* 🤖 **Computational Urban Science**
 * 🛰️ **GIS, Remote Sensing & Spatial Analysis**
 * 📈 **Urban Scaling and Economic Development**
 
@@ -18,7 +18,6 @@ I'm exploring new computational and spatial methods to study cities, including:
 
 * Geospatial data science
 * Machine learning and embeddings
-* Agent-based modelling
 * Complexity approaches to urban systems
 * Spatial and network analysis
 
